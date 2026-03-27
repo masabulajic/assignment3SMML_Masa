@@ -95,11 +95,6 @@ We use a transformed metric where:
 │   ├── stability.py
 │   └── plotting.py
 │
-├── results/
-│   ├── synthetic/
-│   ├── diabetes/
-│   └── extension_*/
-│
 ├── figures/
 │   ├── synthetic_*.png
 │   ├── diabetes_*.png
